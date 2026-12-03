@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Coordinación de entregas de última milla entre comercios, operación y repartidores.</b><br>
+  <b>Coordinación de entregas de última milla entre comercios locales, operación y repartidores.</b><br>
   <sub>Pedidos con asignación automática, seguimiento por etapas y evidencia fotográfica, todo en una aplicación web.</sub>
 </p>
 
